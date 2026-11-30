@@ -156,7 +156,7 @@ export default function Hero() {
                     loop
                     autoPlay
                     playsInline
-                    preload="auto"
+                    preload="metadata"
                     disablePictureInPicture
                     controls={false}
                     src={"/video/kg/home.mp4"}
