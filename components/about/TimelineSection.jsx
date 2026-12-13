@@ -11,7 +11,7 @@ gsap.registerPlugin(ScrollTrigger);
 const years = [
   {
     year: "1977",
-    image: "/img/kg/year-1977.png",
+    image: "/img/kg/year-1988.png",
     title: "Humble beginnings",
     description:
       "Kristal Graphics has been around since 1977. Trusted for our quality, partnered with for our expertise.",
